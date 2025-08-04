@@ -413,7 +413,7 @@ const HomePage = () => {
                 </Link>
               </li>
               <li>
-                <a href="https://github.com/Rohitsharma97714/Niche-E-commerce-Platform-for-Handmade-Products" target="_blank" rel="noreferrer" className="hover:underline">💻 GitHub Repo</a>
+                <a href="https://github.com/thevineeth47/productshub" target="_blank" rel="noreferrer" className="hover:underline">💻 GitHub Repo</a>
               </li>
               <li>
                 <Link to="/terms" className="hover:underline">📄 Terms & Conditions</Link>
